@@ -1,0 +1,55 @@
+{
+  "google": {
+    "name": "Optica López | Plaza Conquistador",
+    "category": "Óptica",
+    "address": "Frente al Don Lee, Av. Domingo Díaz, Panama City, Panamá Province",
+    "phone": "217-1903",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 9 a.m. a 6 p.m., Copiar el horario de atención"
+    },
+    "rating": "4.7",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Nilka Marín\n1 opinión",
+        "stars": "5",
+        "text": "Satisfecha con la atención brindada en la sucursal de Óptica López de Plaza Conquistador. La atención de la Licenciada Moscoso personalizada, las chicas del counter muy atentas."
+      },
+      {
+        "name": "Nilka Marín\n1 opinión",
+        "stars": "5",
+        "text": "Satisfecha con la atención brindada en la sucursal de Óptica López de Plaza Conquistador. La atención de la Licenciada Moscoso personalizada, las chicas del counter muy atentas."
+      },
+      {
+        "name": "Marisa Martinez\n3 opiniones",
+        "stars": "5",
+        "text": "Me atendí en abril, me atendieron muy bien y los lentes estuvieron listos en poco tiempo. Me siento cómoda con mis lentes en el tiempo que tengo de usarlos, igual mi esposo y mi hija que se atendieron también"
+      },
+      {
+        "name": "Marisa Martinez\n3 opiniones",
+        "stars": "5",
+        "text": "Me atendí en abril, me atendieron muy bien y los lentes estuvieron listos en poco tiempo. Me siento cómoda con mis lentes en el tiempo que tengo de usarlos, igual mi esposo y mi hija que se atendieron también"
+      },
+      {
+        "name": "Alejandra Cosme\nLocal Guide · 766 opiniones · 7,510 fotos",
+        "stars": "5",
+        "text": "Me encantó la atención de la doctora, y mucho más el precio. Ya había ido a dos ópticas años anteriores,  y el precio de esas dos ópticas eran el doble de lo que me costo acá. Tienen gran variedad de aros, y eso me fascinó. Sin duda, hasta el momento la mejor."
+      },
+      {
+        "name": "Alejandra Cosme\nLocal Guide · 766 opiniones · 7,510 fotos",
+        "stars": "5",
+        "text": "Me encantó la atención de la doctora, y mucho más el precio. Ya había ido a dos ópticas años anteriores,  y el precio de esas dos ópticas eran el doble de lo que me costo acá. Tienen gran variedad de aros, y eso me fascinó. Sin duda, hasta el momento la mejor."
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T09:19:34.385472"
+}
